@@ -1,0 +1,21 @@
+<section class="max-w-lg mx-auto">
+    <h1 class="text-3xl font-bold mb-6">Contact</h1>
+    <p class="text-base-content/70 mb-8">
+        Have a project in mind or just want to say hello? Send a message and I'll get back to you.
+    </p>
+    <form class="space-y-4" onsubmit="event.preventDefault()">
+        <label class="form-control w-full">
+            <span class="label-text mb-1">Name</span>
+            <input type="text" placeholder="Your name" class="input input-bordered w-full" required />
+        </label>
+        <label class="form-control w-full">
+            <span class="label-text mb-1">Email</span>
+            <input type="email" placeholder="you@example.com" class="input input-bordered w-full" required />
+        </label>
+        <label class="form-control w-full">
+            <span class="label-text mb-1">Message</span>
+            <textarea class="textarea textarea-bordered w-full" rows="4" placeholder="Your message" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary w-full">Send Message</button>
+    </form>
+</section>
