@@ -1,22 +1,29 @@
-<section>
-    <h1 class="text-3xl font-bold mb-8 text-center">Services</h1>
-    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3 max-w-5xl mx-auto">
-        <div class="card bg-base-100 shadow-md">
-            <div class="card-body">
-                <h2 class="card-title">Web Development</h2>
-                <p>Responsive, performant websites and web apps built with modern standards.</p>
+<section class="relative min-h-[85vh] w-full overflow-hidden rounded-box">
+    <!-- 3D eye backdrop -->
+    <div id="container3D" class="absolute inset-0 z-0"></div>
+
+    <!-- Content on top -->
+    <div class="relative z-10 flex flex-col items-center justify-center min-h-[85vh] px-4 py-12">
+        <h1 class="text-4xl font-bold mb-10 text-center text-white drop-shadow-lg">Services</h1>
+
+        <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3 max-w-5xl w-full">
+            <div class="card bg-base-100/85 backdrop-blur-sm shadow-lg">
+                <div class="card-body">
+                    <h2 class="card-title">Web Development</h2>
+                    <p>Responsive, performant websites and web apps built with modern standards.</p>
+                </div>
             </div>
-        </div>
-        <div class="card bg-base-100 shadow-md">
-            <div class="card-body">
-                <h2 class="card-title">UI Implementation</h2>
-                <p>Pixel-accurate layouts from design files using Tailwind, DaisyUI, and semantic HTML.</p>
+            <div class="card bg-base-100/85 backdrop-blur-sm shadow-lg">
+                <div class="card-body">
+                    <h2 class="card-title">UI Implementation</h2>
+                    <p>Pixel-accurate layouts from design files using Tailwind, DaisyUI, and semantic HTML.</p>
+                </div>
             </div>
-        </div>
-        <div class="card bg-base-100 shadow-md md:col-span-2 lg:col-span-1">
-            <div class="card-body">
-                <h2 class="card-title">Consulting</h2>
-                <p>Code reviews, architecture advice, and help shipping your next project.</p>
+            <div class="card bg-base-100/85 backdrop-blur-sm shadow-lg md:col-span-2 lg:col-span-1">
+                <div class="card-body">
+                    <h2 class="card-title">Consulting</h2>
+                    <p>Code reviews, architecture advice, and help shipping your next project.</p>
+                </div>
             </div>
         </div>
     </div>

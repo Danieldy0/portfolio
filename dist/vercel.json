@@ -1,0 +1,5 @@
+{
+  "buildCommand": "echo \"const SUPABASE_URL = '${SUPABASE_URL}'; const SUPABASE_ANON_KEY = '${SUPABASE_ANON_KEY}';\" > src/pages/admin/auth/config.js",
+  "outputDirectory": ".",
+  "installCommand": "echo 'No install needed'"
+}

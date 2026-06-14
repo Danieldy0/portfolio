@@ -1,0 +1,8 @@
+Model Information:
+* title:	BREENGRUB ADVISOR
+* source:	https://sketchfab.com/3d-models/breengrub-advisor-058b234916ab460e9d0b34fbcfee99fe
+* author:	Termoral Darknought (https://sketchfab.com/TermalDarknough)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works
